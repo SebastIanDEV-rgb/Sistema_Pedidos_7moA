@@ -1,5 +1,5 @@
 // --- 0. ESTADO GLOBAL Y HELPERS ---
-const API_URL = 'http://localhost/Sistema_Pedidos_7moA-main/API';
+const API_URL = 'API';
 const $ = s => document.querySelector(s);
 let carrito = JSON.parse(localStorage.getItem('carritoHamNurguesas')) || [];
 let clienteActual = JSON.parse(localStorage.getItem('clienteHamNurguesas')) || null;
