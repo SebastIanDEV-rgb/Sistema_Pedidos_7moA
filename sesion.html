@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos de Comida - Cuenta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <a href="./index.html" class="btn btn-light btn-sm fw-bold">← Volver al Menú</a>
+        </div>
+        <div class="titulox">
+            <b><h1>HamNurguesas</h1></b>
+        </div>
+        <div class="envio">
+            <a>Envíos solo en <b>Bahía Blanca</b></a>
+        </div>
+    </header>
+
+    <main>
+        <div id="mensajeError" class="alert alert-danger d-none" role="alert"></div>
+
+        <div class="row g-4">
+            <!-- COLUMNA 1: INICIAR SESIÓN -->
+            <div class="col-md-5">
+                <div class="card p-4 shadow-sm">
+                    <h3>Iniciar Sesión</h3>
+                    <p class="text-muted small">Si ya tenés cuenta, ingresá con tu email y contraseña.</p>
+
+                    <form id="formLogin">
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="loginEmail" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="loginPassword" placeholder="••••••••" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 fw-bold">Ingresar</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- COLUMNA 2: CREAR CUENTA -->
+            <div class="col-md-7">
+                <div class="card p-4 shadow-sm">
+                    <h3>¿Sos nuevo? Creá tu cuenta</h3>
+                    <p class="text-muted small">Completá tus datos una sola vez para hacer tus pedidos.</p>
+
+                    <form id="formRegistro">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="regEmail" class="form-label">Correo electrónico *</label>
+                                <input type="email" class="form-control" id="regEmail" placeholder="tu@email.com" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="regPassword" class="form-label">Contraseña *</label>
+                                <input type="password" class="form-control" id="regPassword" placeholder="Creá una contraseña" required>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="regNombre" class="form-label">Nombre *</label>
+                                <input type="text" class="form-control" id="regNombre" placeholder="Ej: Juan" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="regApellido" class="form-label">Apellido *</label>
+                                <input type="text" class="form-control" id="regApellido" placeholder="Ej: Pérez" required>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="regTelefono" class="form-label">Teléfono *</label>
+                                <input type="text" class="form-control" id="regTelefono" placeholder="Ej: 2914123456" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="regDireccion" class="form-label">Dirección (Calle y Número) *</label>
+                                <input type="text" class="form-control" id="regDireccion" placeholder="Ej: Alsina 123" required>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="regPiso" class="form-label">Piso / Dpto</label>
+                                <input type="text" class="form-control" id="regPiso" placeholder="Ej: Piso 2 Dpto A">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="regBarrio" class="form-label">Barrio / Zona</label>
+                                <input type="text" class="form-control" id="regBarrio" placeholder="Ej: Centro">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 fw-bold">Registrarme e Ingresar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="appp.js"></script> 
+</body>
+</html>
